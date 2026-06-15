@@ -1,0 +1,12 @@
+[project]
+name = "jads-agent-demo"
+version = "1.0.0"
+description = "Standalone supervisor demo of an agentic stakeholder system"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "mistralai>=2.4.9",
+    "streamlit>=1.45.0,<2",
+]
+
+[tool.uv]
+package = false
